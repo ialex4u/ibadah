@@ -8,7 +8,7 @@ Ibadah is a free Qur'an app — no ads, no sign-up.
 
 ## 📥 Download / App kaise milegi
 
-**[⬇️ Ibadah v1.7 APK download karo](https://github.com/ialex4u/ibadah/releases/tag/v1.7)**
+**[⬇️ Ibadah ka latest version download karo](https://github.com/ialex4u/ibadah/releases/latest)**
 
 1. Upar wale link par jao aur APK file download karo.
 2. Phone mein file kholo aur install karo.
