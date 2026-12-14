@@ -18,6 +18,21 @@ Ibadah is a free Qur'an app — no ads, no sign-up.
 2. Open the file on your phone and install it.
 3. If you see an "unknown app" message, tap **Allow**.
 
+## 🍎 iPhone / iOS
+
+iPhone par Ibadah web version se chalegi:
+
+1. Safari mein yeh page kholo: https://muse.ai/s/ibadah-app-sxq6xt8xm5xqdxrxq/On1pBEU8oM50dJhXoghYre_uZaFP1O-Wdvi1RW2B6xE
+2. Neeche Share wala button dabao
+3. "Add to Home Screen" select karo
+
+Home screen par Ibadah ka icon ban jayega, bilkul app ki tarah khulega.
+
+On iPhone, Ibadah runs as a web version:
+1. Open the page above in Safari
+2. Tap the Share button
+3. Select "Add to Home Screen"
+
 ## ✨ Features
 
 - 📖 Poora Qur'an — 114 surah, 6,236 ayaat / Complete Qur'an — 114 surahs, 6,236 ayaat
