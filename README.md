@@ -1,2 +1,40 @@
-# ibadah
-Ibadah: Scroll for Sukoon is a free, ad-free Qur'an app with no sign-up. Swipe full-screen ayaat like a feed in Hinglish, Urdu, Hindi, or English, listen to tilawat with word-by-word highlighting, read offline, and take notes. Also includes prayer times, Qibla, 273 duas, 38,127 hadith, dhikr, 99 Names, Islamic calendar, zakat calculator &amp; Seerat.
+# Ibadah: Scroll for Sukoon
+
+**Ek ayah, ek screen. Scroll karo, suno, aur sukoon pao.**
+**One ayah per screen. Scroll, listen, and find sukoon.**
+
+Ibadah ek free Qur'an app hai — koi ads nahi, koi sign-up nahi.
+Ibadah is a free Qur'an app — no ads, no sign-up.
+
+## 📥 Download / App kaise milegi
+
+**[⬇️ Ibadah v1.7 APK download karo](https://github.com/ialex4u/ibadah/releases/tag/v1.7)**
+
+1. Upar wale link par jao aur APK file download karo.
+2. Phone mein file kholo aur install karo.
+3. Agar "unknown app" wala message aaye toh **Allow** kar do.
+
+1. Open the link above and download the APK file.
+2. Open the file on your phone and install it.
+3. If you see an "unknown app" message, tap **Allow**.
+
+## ✨ Features
+
+- 📖 Poora Qur'an — 114 surah, 6,236 ayaat / Complete Qur'an — 114 surahs, 6,236 ayaat
+- 🌐 Translation: Hinglish, Hindi, Urdu aur English / Translations in Hinglish, Hindi, Urdu and English
+- 🎧 Tilawat audio, word-by-word highlight ke saath / Tilawat audio with word-by-word highlighting
+- 🕌 Namaz ke time aur countdown / Prayer times with countdown
+- 🧭 Qibla direction
+- 📿 Dhikr counter aur 99 Names / Dhikr counter and 99 Names
+- 🤲 Roz ki duayein aur Hadith / Daily duas and Hadith
+- 🌙 Dark/light theme / Dark and light themes
+
+## 🤲 Dua ki darkhwast / A small request
+
+Agar app pasand aaye toh apni duaon mein yaad rakhna, aur link aage share kar dena taaki aur logo tak bhi pahunche.
+If you like the app, please remember us in your duas and share the link so it reaches more people.
+
+---
+
+*Ibadah: Scroll for Sukoon — free hai, hamesha free rahegi, In Sha Allah.*
+*Ibadah: Scroll for Sukoon — free, and always free, In Sha Allah.*
