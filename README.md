@@ -27,16 +27,24 @@ iPhone par Ibadah web version se chalegi:
 3. "Add to Home Screen" select karo
 
 Home screen par Ibadah ka icon ban jayega, bilkul app ki tarah khulega.
+Note: Notification wala hissa sirf Android app mein hai.
 
 On iPhone, Ibadah runs as a web version:
+
 1. Open the page above in Safari
 2. Tap the Share button
 3. Select "Add to Home Screen"
+
+An Ibadah icon will appear on your home screen and open like an app.
+Note: Notifications are available only in the Android app.
 
 ## ✨ Features
 
 - 📖 Poora Qur'an — 114 surah, 6,236 ayaat / Complete Qur'an — 114 surahs, 6,236 ayaat
 - 🌐 Translation: Hinglish, Hindi, Urdu aur English / Translations in Hinglish, Hindi, Urdu and English
+- 🗣️ App language options: Hinglish, English, Urdu, Hindi
+- 🔔 Notification language options, daily ayah Arabic + transliteration + Urdu + Hinglish matlab ke saath
+- 🤲 Aaj ki achi baat — Text only ya Greeting card share karo
 - 🎧 Tilawat audio, word-by-word highlight ke saath / Tilawat audio with word-by-word highlighting
 - 🕌 Namaz ke time aur countdown / Prayer times with countdown
 - 🧭 Qibla direction
@@ -47,6 +55,7 @@ On iPhone, Ibadah runs as a web version:
 ## 🤲 Dua ki darkhwast / A small request
 
 Agar app pasand aaye toh apni duaon mein yaad rakhna, aur link aage share kar dena taaki aur logo tak bhi pahunche.
+
 If you like the app, please remember us in your duas and share the link so it reaches more people.
 
 ---
